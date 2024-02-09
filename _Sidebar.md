@@ -1,6 +1,7 @@
-#### Proyectos JDBC - Java
+#### Modelo Conceptual
 * [Enunciado del proyecto](Enunciado-del-proyecto)
-* [Proyecto Swing Jdbc - Maven Sqlite](Maven-Spring-Swing)
+* [Modelo Conceptual](Modelo-conceptual)
+
 * [Requerimientos](Requerimientos)
 * [Listado de Casos de Uso](Casos-de-Uso)
 ---------
