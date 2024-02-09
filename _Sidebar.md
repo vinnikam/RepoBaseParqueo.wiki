@@ -1,6 +1,8 @@
 #### Proyectos JDBC - Java
-* [Proyecto Swing Jdbc - Sqlite](Swing---Jdbc---SQlite)
+* [Enunciado del proyecto](Enunciado)
 * [Proyecto Swing Jdbc - Maven Sqlite](Maven-Spring-Swing)
 * [Requerimientos](Requerimientos)
 * [Listado de Casos de Uso](Casos-de-Uso)
 ---------
+
+[Enunciado del proyecto](https://github.com/MISW-4101-Practicas/TutorialCanciones/wiki/Enunciado-del-proyecto)
