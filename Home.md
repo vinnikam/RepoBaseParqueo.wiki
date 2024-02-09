@@ -1,4 +1,4 @@
-### Proyecto Parqueadero 3D :copyright:
+### Proyecto Parqueadero - Genérico
 ---
 
 
