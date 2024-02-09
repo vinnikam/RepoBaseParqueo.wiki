@@ -4,8 +4,10 @@
 | [<< HUAAA >>](<< HUAAA >>) | << Nombre >>  | <<Descripción>>| @Usuario |
 
 
-### Revision 
-| Código| Nombre | Descripción | Responsable | 
+### Revisión 
+| Criterio| Comentario| Realizado por| Solucionado| 
 |-------------------------|---------------|-------------------------|----|
-| [<< HUAAA >>](<< HUAAA >>) | << Nombre >>  | <<Descripción>>| @Usuario |
-| [<< HUAAA >>](<< HUAAA >>) | << Nombre >>  | <<Descripción>>| @Usuario |
+| Forma | << Comentario >> | @usuario| << Si/No >> |
+| Completo | << Comentario >> | @usuario| << Si/No >> |
+| Consistente | << Comentario >> | @usuario| << Si/No >> |
+| Independiente | << Comentario >> | @usuario| << Si/No >> |
