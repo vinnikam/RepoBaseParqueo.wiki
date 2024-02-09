@@ -1,5 +1,5 @@
 ### Proyecto Parqueadero 3D
-|------|
+------
 
 
 | Integrantes| Correo | Rol |
