@@ -1,6 +1,3 @@
-### Enunciado del proyecto. 
-***
-
 Lorenzo es un melómano y un coleccionista de música. Ha pasado toda su vida coleccionando álbumes musicales en discos, casetes y CDs, y tiene tantos, que tiene problemas para recordar en cuál álbum puede encontrar una canción que quiere escuchar. Para solucionar este problema un amigo le recomendó hacer un sistema para almacenar la información de su colección y tener dónde buscar en su colección de manera más fácil las canciones que quiere ubicar.
 
 Lorenzo quiere tener un listado de álbumes para guardar por cada uno el título, año de producción, descripción, los artistas que interpretaron las canciones, las canciones que contiene y el medio sobre el cual está grabado. La idea es que el sistema le permita adicionar álbumes en cualquier momento, sin embargo, el sistema le debe permitir modificar sus datos, e incluso borrar los álbumes si ingresa alguno repetido o que se dañó y ya no se puede escuchar.
