@@ -1,5 +1,5 @@
 #### Proyectos JDBC - Java
-* [Enunciado del proyecto](Enunciado)
+* [Enunciado del proyecto](Enunciado-del-proyecto)
 * [Proyecto Swing Jdbc - Maven Sqlite](Maven-Spring-Swing)
 * [Requerimientos](Requerimientos)
 * [Listado de Casos de Uso](Casos-de-Uso)
