@@ -9,7 +9,11 @@
 ### Revisión 
 | Criterio| Comentario| Realizado por| Solucionado| 
 |-------------------------|---------------|-------------------------|----|
-| Forma | << Comentario >> | @usuario| << Si/No >> |
 | Completo | << Comentario >> | @usuario| << Si/No >> |
 | Consistente | << Comentario >> | @usuario| << Si/No >> |
-| Independiente | << Comentario >> | @usuario| << Si/No >> |
+| Negociable| << Comentario >> | @usuario| << Si/No >> |
+| Valiosa| << Comentario >> | @usuario| << Si/No >> |
+| Estimable| << Comentario >> | @usuario| << Si/No >> |
+| Pequeña| << Comentario >> | @usuario| << Si/No >> |
+| Comprobable| << Comentario >> | @usuario| << Si/No >> |
+
