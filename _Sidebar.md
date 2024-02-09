@@ -9,10 +9,7 @@
 * [Historias de usuario](Historias-de-Usuario)
 ---------
 
-#### Análisis
-* [Requerimientos](requerimientos)
-* [Casos de Uso](Casos-de-Uso)
-* [Historias de usuario](Historias-de-Usuario)
-* [Requerimientos](Requerimientos)
-* [Listado de Casos de Uso](Casos-de-Uso)
----------
+#### Diseño UML de la solución
+* [Diseño UML de la solución](Diseño UML de la solución)
+
+----
