@@ -11,8 +11,8 @@
 | Vinni |Vinni@ucentral.edu.co | Asesor |
 
 
-_**La información es de referencia y ha sido generada como ejemplo metodológico, es susceptible de ser modificada y acomodada según el gusto del lector. 
+_**La información es de referencia y ha sido generada como ejemplo metodológico, es susceptible de ser modificada y acomodada según el gusto del lector.**_
 
-Cordialmente
+_**Cordialmente**_
 
-Vinni**_
+_**Vinni**_
