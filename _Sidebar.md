@@ -15,4 +15,6 @@
 
 #### Formatos
 * [F01 Casos de uso](F01-Casos-de-uso)
+* [F02 Lista Historias de usuario](F01-Lista-Historias-de-usuario)
+* [F03 Historia de usuario](F03-Historia-de-usuario)
 ----
