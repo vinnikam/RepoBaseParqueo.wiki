@@ -8,8 +8,8 @@ Lorenzo también es aficionado a guardar textos curiosos acerca de los intérpre
 
 Con toda esta información, Lorenzo quisiera que el sistema le permita hacer las siguientes búsquedas:
 
-Buscar canciones utilizando una parte del título
+1. Buscar canciones utilizando una parte del título
 
-Buscar álbumes utilizando una parte del título
+1. Buscar álbumes utilizando una parte del título
 
-Buscar canciones utilizando una parte del nombre de un intérprete
+1. Buscar canciones utilizando una parte del nombre de un intérprete
