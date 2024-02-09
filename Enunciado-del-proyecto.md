@@ -1,4 +1,4 @@
-###Enunciado del proyecto. 
+### Enunciado del proyecto. 
 ***
 
 Lorenzo es un melómano y un coleccionista de música. Ha pasado toda su vida coleccionando álbumes musicales en discos, casetes y CDs, y tiene tantos, que tiene problemas para recordar en cuál álbum puede encontrar una canción que quiere escuchar. Para solucionar este problema un amigo le recomendó hacer un sistema para almacenar la información de su colección y tener dónde buscar en su colección de manera más fácil las canciones que quiere ubicar.
