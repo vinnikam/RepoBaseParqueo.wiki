@@ -1,4 +1,4 @@
 | Código| Descripción | Rol | Usuario Funcional | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
-| <<RQ-0#>> | <<detalle qué, quien y cómo>>| <<rol que ejecuta>> | <<@Usuario funcional>> |
+| < <RQ - ##> > | < < Detalle qué, quien y cómo> >| < < Rol que ejecuta > > | @Usuario funcional |
 
