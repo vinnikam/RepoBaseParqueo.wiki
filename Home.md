@@ -10,3 +10,9 @@
 | Elsa Patero | elsapatero@ucentral.edu.co | Desarrollador |
 | Vinni |Vinni@ucentral.edu.co | Asesor |
 
+
+_**La información es de referencia y ha sido generada como ejemplo metodológico, es susceptible de ser modificada y acomodada según el gusto del lector. 
+
+Cordialmente
+
+Vinni**_
