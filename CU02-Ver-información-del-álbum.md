@@ -29,6 +29,6 @@
 | -----| ---- |
 | 2. Al consultar la información se obtiene una abrupta desconexión de la persistencia | Generar un mensaje en un popup  |
 > [!WARNING]
-> No se tiene conexión con los datos, 
+> No se tiene conexión con los datos
 
 
