@@ -1,3 +1,6 @@
 | Código| Nombre corto | Prioridad | 
 |-------------------------|---------------|-------------------------|
-| < < CU ## > > | < < Descripción breve > >   | - [ ] alta  - [ ] media  - [ ] baja | 
+| < < CU ## > > | < < Descripción breve > >   | 
+- [x] alta  
+- [x] media  
+- [x] baja | 
