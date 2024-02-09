@@ -18,7 +18,7 @@
 | Actor | Sistema|
 | -----| ---- |
 | < < #. Acción realizada por el actor > > |  |
-| #. Hacer click sobre botón "Guardar"| < < Acción realizada por el sistema> >  |
+| | < < Acción realizada por el sistema> >  |
 
 
 ## Excepciones
