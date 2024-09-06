@@ -17,8 +17,9 @@
 
 | Actor | Sistema|
 | -----| ---- |
-| < < #. Acción realizada por el actor > > |  |
-| | < < Acción realizada por el sistema> >  |
+| 1. Admin: Digita nombre de usuario y contraseña   |  |
+| 2. Admin: Hace click sobre botón validar| 3. Lanza validación de los datos contra persistencia (BD)  |
+| | 4. Redirección a la zona segura |
 
 
 ## Excepciones
