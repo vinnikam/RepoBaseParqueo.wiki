@@ -26,5 +26,6 @@
 
 | Paso | Solución|
 | -----| ---- |
-|3. No existe |1. Genera mensaje en pantalla no existe usuario. 2. Redirige a pantalla de inicio de sesión.  |
+|3. No existe |1. Genera mensaje en pantalla **no existe usuario con los datos ingresados**. 2. Redirige a pantalla de inicio de sesión.  |
+|4. Pagina segura no existe |1. Presenta mensaje **Espacio no disponible, intente despues**. 2. Redirige a pantalla de inicio de sesión. |
 
