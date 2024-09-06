@@ -26,5 +26,5 @@
 
 | Paso | Solución|
 | -----| ---- |
-| < < #. descripción del fallo > > |< < #. descripción de la solución > > |
+|3. No existe |1. Genera mensaje en pantalla no existe usuario. 2. Redirige a pantalla de inicio de sesión.  |
 
