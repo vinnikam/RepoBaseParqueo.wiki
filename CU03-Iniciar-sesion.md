@@ -11,7 +11,7 @@
 | Requerimiento  base  | RQ 1|
 | Precondiciones  | El administrador recibirá sus datos de ingreso vía correo. El Votante usa su código único asignado en la entidad educativa y un código enviado por correo. |
 | Postcondiciones | Acceso a las pantallas seguras  |
-| Mockup| < < Imagen de referencia > > |
+| Mockup| ![Mockup](https://github.com/user-attachments/assets/ec601ea7-b512-4794-9e70-d5fe8a355272) |
 
 ## Flujo
 
