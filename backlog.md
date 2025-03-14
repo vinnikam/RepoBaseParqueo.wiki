@@ -16,7 +16,7 @@ PHU* (Puntos de Historia de Usuario - Story point)
 
 
 ### Información importante
-Vea el siguiente documento para aclarar algunas dudas acerca del BackLog, PHU y Historia Pivote. [Generalidades_Backlog.pdf](https://github.com/user-attachments/files/19254803/Generalidades_Backlog.pdf)
+Vea el siguiente documento para aclarar algunas dudas acerca del BackLog, PHU y Historia Pivote. [Generalidades_Backlog.pdf]()
 
 
 ### Ejemplo de tareas 
