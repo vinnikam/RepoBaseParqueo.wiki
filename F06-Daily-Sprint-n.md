@@ -1,4 +1,5 @@
 ## Dailys Sprint n
+[Ejemplo_Daily.txt](https://github.com/user-attachments/files/19514705/Ejemplo_Daily.txt)
 
 #### Daily 2. Fecha 17-3-2025 10:00 am
 
