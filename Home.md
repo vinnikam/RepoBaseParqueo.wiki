@@ -1,9 +1,6 @@
 ### Proyecto de referencia Al_Bum_ES 
 ---
 
-
-
-
 | Integrantes| Correo | Rol |
 |------|-----|----|
 | Lorenzo Antonio Salas | lasalas@ucentral.edu.co | Desarrollador |
