@@ -1,7 +1,7 @@
-| Identificador| HU005 | 
+| Identificador| HU00N | 
 |-------------------------|---------------|
-| Nombre | Crear álbum | 
-| Descripción| Como coleccionista de música quiero crear un nuevo álbum para organizar las canciones y encontrarlas fácilmente. **Debe tener los datos título, año de producción, descripción y medio.**  | 
+| Nombre | Crear evento | 
+| Descripción| Como usuario quiero registrar un evento (con los datos hora, nombre evento, fecha lugar y patrocinador del evento, numero de boletas y numero de boletas por cada una de las 3 ubicaciones) para listar y vender posteriormente boletas. **Debe tener los datos título, año de producción, descripción y medio.**  | 
 | Criterios de aceptación| * El campo Título no debe estar vacío | 
 | | * El campo Título no debe estar vacío | 
 | | * El campo Año de producción no debe estar vacío | 
