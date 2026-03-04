@@ -5,7 +5,7 @@
 | -----| ---- |
 | Autor | @Vinni - 26/08/2014|
 | Nombre | Ver información del álbum |
-| Descripción | El usuario puede visualiza los datos del álbum tales como nombre, autor o autores, año y empresa de discos. Adicionalmente listará el listado de las canciones visualizando nombre, autor y tiempo. La Lista debe estar ordenada por año del álbum de menor a mayor.  |
+| Descripción | El usuario puede visualiza los datos del álbum tales como nombre, autor o autores, año y empresa de discos. Adicionalmente visualizará el listado de las canciones visualizando nombre, autor y tiempo. La Lista debe estar ordenada por año del álbum de menor a mayor.  |
 | Datos entrada| N/A |
 | Datos salida| nombre álbum, autor o autores, año, empresa discos, listado de discos (nombre, autor y tiempo)  |
 | Actor | usuario |
