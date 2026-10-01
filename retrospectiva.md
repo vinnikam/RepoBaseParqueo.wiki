@@ -61,3 +61,7 @@ Que hicimos bien??
 Que no hicimos tan bien??
 Que debemos mantener ??
 Que debemos evitar ??
+[retrospectiva.txt](https://github.com/user-attachments/files/32882296/retrospectiva.txt)
+
+
+Ejemplo : 
