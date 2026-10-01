@@ -53,3 +53,11 @@ Para que la retrospectiva sea efectiva, estas son las acciones concretas e inmed
 
 ## 💬 Notas y Conclusiones del Equipo
 > **Cierre:** "La retrospectiva es un espacio seguro para inspeccionar y adaptar. El enfoque siempre está en mejorar el sistema y el proceso, no en buscar culpables."
+
+
+## PREGUNTAS OBLIGATORIAS A RESPONDER
+
+Que hicimos bien??
+Que no hicimos tan bien??
+Que debemos mantener ??
+Que debemos evitar ??
